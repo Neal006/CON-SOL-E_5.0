@@ -1,0 +1,325 @@
+.aboutPage {
+    padding-top: var(--nav-height);
+}
+
+/* ===== PAGE HERO ===== */
+.pageHero {
+    padding: 80px 0 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.pageHero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(220, 38, 38, 0.06) 0%, transparent 60%);
+    border-radius: 50%;
+}
+
+.pageHeroContent {
+    position: relative;
+    z-index: 1;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.pageHeroContent h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.pageHeroContent h1 span {
+    background: var(--gradient-red);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.pageHeroContent p {
+    font-size: 1.15rem;
+    color: var(--silver-muted);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ===== STORY SECTION ===== */
+.story {
+    padding: 80px 0;
+    position: relative;
+}
+
+.storyContainer {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.storyText h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+}
+
+.storyText h2 span {
+    background: var(--gradient-red);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.storyText p {
+    color: var(--silver-muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 1.2rem;
+}
+
+.storyHighlight {
+    padding: 24px;
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    border-left: 4px solid var(--primary-red);
+    margin-top: 1.5rem;
+}
+
+.storyHighlight p {
+    font-size: 1rem;
+    color: var(--silver);
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+/* ===== TIMELINE ===== */
+.timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(180deg, var(--primary-red), var(--dark-red), transparent);
+}
+
+.timelineItem {
+    position: relative;
+    margin-bottom: 32px;
+    padding-left: 24px;
+}
+
+.timelineItem::before {
+    content: '';
+    position: absolute;
+    left: -35px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--primary-red);
+    box-shadow: 0 0 12px rgba(220, 38, 38, 0.5);
+}
+
+.timelineItem h4 {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 0.4rem;
+}
+
+.timelineItem span {
+    font-size: 0.8rem;
+    color: var(--primary-red);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.timelineItem p {
+    font-size: 0.9rem;
+    color: var(--silver-muted);
+    line-height: 1.6;
+    margin-top: 0.4rem;
+}
+
+/* ===== TEAM SECTION ===== */
+.team {
+    padding: 100px 0;
+    background: var(--dark-bg);
+    position: relative;
+}
+
+.team::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--primary-red), transparent);
+}
+
+.teamContainer {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 24px;
+    text-align: center;
+}
+
+.teamGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-top: 3rem;
+}
+
+.teamCard {
+    padding: 32px 24px;
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    text-align: center;
+    transition: var(--transition-smooth);
+    position: relative;
+    overflow: hidden;
+}
+
+.teamCard::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--gradient-glow);
+    opacity: 0;
+    transition: var(--transition-smooth);
+}
+
+.teamCard:hover {
+    transform: translateY(-6px);
+    border-color: rgba(220, 38, 38, 0.3);
+    box-shadow: var(--shadow-red);
+}
+
+.teamCard:hover::after {
+    opacity: 1;
+}
+
+.teamAvatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--gradient-red);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    font-size: 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.teamCard h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+    position: relative;
+    z-index: 1;
+}
+
+.teamCard p {
+    font-size: 0.85rem;
+    color: var(--primary-red);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== VALUES ===== */
+.values {
+    padding: 100px 0;
+}
+
+.valuesContainer {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 24px;
+    text-align: center;
+}
+
+.valuesGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 3rem;
+}
+
+.valueCard {
+    padding: 40px 28px;
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    transition: var(--transition-smooth);
+}
+
+.valueCard:hover {
+    transform: translateY(-4px);
+    border-color: rgba(220, 38, 38, 0.3);
+    box-shadow: var(--shadow-red);
+}
+
+.valueIcon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.valueCard h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+}
+
+.valueCard p {
+    font-size: 0.9rem;
+    color: var(--silver-muted);
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .pageHeroContent h1 {
+        font-size: 2.5rem;
+    }
+
+    .storyContainer {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .valuesGrid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}

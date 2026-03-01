@@ -1,0 +1,354 @@
+.workPage {
+    padding-top: var(--nav-height);
+}
+
+/* ===== PAGE HERO ===== */
+.pageHero {
+    padding: 80px 0 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.pageHero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(220, 38, 38, 0.06) 0%, transparent 60%);
+    border-radius: 50%;
+}
+
+.pageHeroContent {
+    position: relative;
+    z-index: 1;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.pageHeroContent h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.pageHeroContent h1 span {
+    background: var(--gradient-red);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.pageHeroContent p {
+    font-size: 1.15rem;
+    color: var(--silver-muted);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ===== PROJECTS SECTION ===== */
+.projects {
+    padding: 80px 0;
+}
+
+.projectsContainer {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.projectsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    margin-top: 3rem;
+}
+
+.projectCard {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: var(--transition-smooth);
+    position: relative;
+}
+
+.projectCard:hover {
+    transform: translateY(-8px);
+    border-color: rgba(220, 38, 38, 0.4);
+    box-shadow: var(--shadow-red);
+}
+
+.projectImage {
+    width: 100%;
+    height: 220px;
+    background: linear-gradient(135deg, var(--dark-card) 0%, var(--dark-surface) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.projectImage::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 50%, var(--glass-bg) 100%);
+}
+
+.projectContent {
+    padding: 28px;
+}
+
+.projectTag {
+    display: inline-block;
+    padding: 4px 14px;
+    background: rgba(220, 38, 38, 0.15);
+    color: var(--primary-red);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    border-radius: 50px;
+    margin-bottom: 0.8rem;
+}
+
+.projectContent h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+}
+
+.projectContent p {
+    font-size: 0.9rem;
+    color: var(--silver-muted);
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+.memberTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.memberTag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px 14px;
+    background: rgba(10, 102, 194, 0.12);
+    border: 1px solid rgba(10, 102, 194, 0.3);
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #5eb8ff;
+    text-decoration: none;
+    transition: var(--transition-smooth);
+    cursor: pointer;
+}
+
+.memberTag:hover {
+    background: rgba(10, 102, 194, 0.25);
+    border-color: #5eb8ff;
+    box-shadow: 0 0 12px rgba(10, 102, 194, 0.3);
+    color: #fff;
+}
+
+.projectTech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.techBadge {
+    padding: 4px 12px;
+    background: var(--dark-card);
+    border: 1px solid var(--border-dark);
+    border-radius: 50px;
+    font-size: 0.75rem;
+    color: var(--silver);
+    font-weight: 500;
+}
+
+/* ===== TECHNICAL SKILLS ===== */
+.skills {
+    padding: 100px 0;
+    background: var(--dark-bg);
+    position: relative;
+}
+
+.skills::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--primary-red), transparent);
+}
+
+.skillsContainer {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 24px;
+    text-align: center;
+}
+
+.skillsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 3rem;
+}
+
+.skillCard {
+    padding: 36px 24px;
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    transition: var(--transition-smooth);
+    text-align: center;
+}
+
+.skillCard:hover {
+    border-color: rgba(220, 38, 38, 0.3);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-red);
+}
+
+.skillIcon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 1rem;
+    border-radius: 16px;
+    background: var(--gradient-red);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+}
+
+.skillCard h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+}
+
+.skillCard p {
+    font-size: 0.85rem;
+    color: var(--silver-muted);
+    line-height: 1.6;
+}
+
+.skillBar {
+    margin-top: 1rem;
+    width: 100%;
+    height: 6px;
+    background: var(--dark-card);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.skillBarFill {
+    height: 100%;
+    background: var(--gradient-red);
+    border-radius: 3px;
+    transition: width 1s ease-out;
+}
+
+/* ===== ACHIEVEMENT ===== */
+.achievement {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.achievementContainer {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.achievementBadge {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 2rem;
+    border-radius: 50%;
+    background: var(--gradient-red);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    font-family: var(--font-heading);
+    font-weight: 900;
+    color: var(--white);
+    box-shadow: var(--shadow-red);
+    animation: glowPulse 3s ease-in-out infinite;
+}
+
+.achievement h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.achievement h2 span {
+    background: var(--gradient-red);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.achievement p {
+    font-size: 1.1rem;
+    color: var(--silver-muted);
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+    .projectsGrid {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .skillsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .pageHeroContent h1 {
+        font-size: 2.5rem;
+    }
+
+    .skillsGrid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .achievementBadge {
+        width: 100px;
+        height: 100px;
+        font-size: 2rem;
+    }
+
+    .achievement h2 {
+        font-size: 2rem;
+    }
+}
