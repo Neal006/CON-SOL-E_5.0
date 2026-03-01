@@ -43,13 +43,13 @@ export default function WorkPage() {
                                 <span className={styles.projectTag}>Automation</span>
                                 <h3>3-axis Gantry System Movement using Mitsubishi PLC</h3>
                                 <p>
-                                    Designed and programmed a complete factory automation solution using Mitsubishi
-                                    PLCs with ladder logic for multi-station coordination.
+                                    Designed & Programmed a complete factory automation solution using Mitsubishi
+                                    PLCs with ladder logic.
                                 </p>
                                 <div className={styles.memberTags}>
-                                    <a href="https://linkedin.com/in/member1" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Kavya Dhamsania</a>
-                                    <a href="https://linkedin.com/in/member2" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Ashutosh Dash</a>
-                                    <a href="https://linkedin.com/in/member2" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Vraj Shah</a>
+                                    <a href="https://www.linkedin.com/in/kavya-dhamsania-0168a827b/" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Kavya Dhamsania</a>
+                                    <a href="https://www.linkedin.com/in/ashutosh-dash-01b33a27b/" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Ashutosh Dash</a>
+                                    <a href="https://www.linkedin.com/in/vraj-shah-015a8b27b/" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Vraj Shah</a>
                                 </div>
                             </div>
                         </div>
@@ -65,9 +65,10 @@ export default function WorkPage() {
                                     Designed and assembled a 3-axis gantry system with the Control Panel.
                                 </p>
                                 <div className={styles.memberTags}>
-                                    <a href="https://linkedin.com/in/member1" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Yeshav Shah</a>
-                                    <a href="https://linkedin.com/in/member2" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Ashutosh Dash</a>
-                                    <a href="https://linkedin.com/in/member2" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Vraj Shah</a>
+                                    <a href="https://www.linkedin.com/in/yeshav-shah-01b15a27b/" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Yeshav Shah</a>
+                                    <a href="https://www.linkedin.com/in/uday-vora-01b1a327b/" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Uday Vora</a>
+                                    <a href="https://www.linkedin.com/in/satyam-jha-01b1a327b/" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Satyam Jha</a>
+                                    <a href="https://www.linkedin.com/in/satyam-jha-01b1a327b/" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Shyam Sojitra</a>
                                 </div>
                             </div>
                         </div>
@@ -83,8 +84,8 @@ export default function WorkPage() {
                                     real-time process monitoring, control, and data visualization.
                                 </p>
                                 <div className={styles.memberTags}>
-                                    <a href="https://linkedin.com/in/member3" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Dhruv Rahangdale</a>
-                                    <a href="https://linkedin.com/in/member3" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Mitansh Patel</a>
+                                    <a href="https://www.linkedin.com/in/dhruv-rahangdale-01b1a327b/" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Dhruv Rahangdale</a>
+                                    <a href="https://www.linkedin.com/in/mitansh-patel-01b1a327b/" target="_blank" rel="noopener noreferrer" className={styles.memberTag}>👤 Mitansh Patel</a>
                                 </div>
                             </div>
                         </div>
@@ -165,14 +166,14 @@ export default function WorkPage() {
                                 <div className={styles.skillBarFill} style={{ width: '85%' }} />
                             </div>
                         </div>
-                        <div className={styles.skillCard}>
+                        <a href="https://github.com/Neal006/CON-SOL-E_VISION_SYSTEM" target="_blank" rel="noopener noreferrer" className={styles.skillCard} style={{ textDecoration: 'none', color: 'inherit', cursor: 'pointer' }}>
                             <div className={styles.skillIcon}>🔍</div>
                             <h4>Vision Systems</h4>
                             <p>Machine vision for inspection, part detection, and quality control</p>
                             <div className={styles.skillBar}>
                                 <div className={styles.skillBarFill} style={{ width: '80%' }} />
                             </div>
-                        </div>
+                        </a>
                         <div className={styles.skillCard}>
                             <div className={styles.skillIcon}>🧠</div>
                             <h4>Generative AI</h4>
@@ -189,7 +190,7 @@ export default function WorkPage() {
                                 <div className={styles.skillBarFill} style={{ width: '85%' }} />
                             </div>
                         </div>
-                        
+
                     </div>
                 </div>
             </section>
